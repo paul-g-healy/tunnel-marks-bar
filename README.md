@@ -1,0 +1,1 @@
+Reads SSH tunnel endpoints from environment variables in O(1) memory and formats a minimal ASCII latency chart for a Neovim marks preview window.
