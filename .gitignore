@@ -1,0 +1,8 @@
+lazy-lock.json
+.DS_Store
+*.log
+dist/
+.ruff_cache/
+.env
+tmp/
+.pytest_cache/
